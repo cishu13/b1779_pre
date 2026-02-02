@@ -31,6 +31,7 @@ import SurvivalHard.listeners.abilitylisteners.RapidFireListener;
 import SurvivalHard.listeners.abilitylisteners.ShockwaveListener;
 import SurvivalHard.listeners.itemlisteners.toollisteners.GrapplingHookListener;
 import SurvivalHard.listeners.itemlisteners.toollisteners.BackpackListener;
+import SurvivalHard.listeners.itemlisteners.toollisteners.BoomerangListener;
 import SurvivalHard.managers.ConsumableManager;
 import SurvivalHard.managers.ManaManager;
 import SurvivalHard.listeners.abilitylisteners.DoubleJumpListener;
@@ -127,6 +128,7 @@ public class SurvivalHard extends JavaPlugin {
         getServer().getPluginManager().registerEvents(new PlayerDamageListener(customPlayerManager), this);
         getServer().getPluginManager().registerEvents(customDamageCalculationListener, this);
         getServer().getPluginManager().registerEvents(new BackpackListener(new Backpack()), this);
+        getServer().getPluginManager().registerEvents(new BoomerangListener(), this);
 
         // Existing command registration...
         getCommand("hardmode").setExecutor(hardModeCommand);
