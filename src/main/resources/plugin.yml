@@ -1,0 +1,45 @@
+name: SurvivalHard
+version: 1.0
+main: SurvivalHard.SurvivalHard
+api-version: 1.21
+description: A fabulous plugin for Minecraft 1.21.5
+author: SurvivalHard
+commands:
+  hardmode:
+    description: Open the skills menu/hardmode display
+    usage: /<command>
+    permission: survivalhard.hardmode
+    permission-level: 2
+  skillxp:
+    description: Set a player's skill XP or level
+    usage: /skillxp <player> <skill> <xp|level> <amount>
+    permission: survivalhard.admin.setskill
+  difficulty:
+    description: Change the hardmode difficulty for a player
+    usage: /difficulty <player> <level>
+    permission: survivalhard.admin.difficulty
+  givecustom:
+    description: Give custom items to a player
+    usage: /givecustom <player> <item_name> <amount>
+    permission: survivalhard.admin.give
+  eventcustom:
+    description: Send an event notification to a player
+    usage: /eventcustom <player> <event_name>
+    permission: survivalhard.admin.event
+
+permissions:
+  survivalhard.admin.setskill:
+    description: Allows setting skill levels and XP for players
+    default: op  # Only ops by default for security
+  survivalhard.admin.difficulty:
+    description: Allows changing the hardmode difficulty level for players
+    default: op  # Only ops by default for security
+  survivalhard.admin.give:
+    description: Allows giving custom items to players
+    default: op  # Only ops by default for security
+  survivalhard.admin.event:
+    description: Allows sending event notifications to players
+    default: op  # Only ops by default for security
+  survivalhard.hardmode:
+    description: Allows control of the hard mode difficulty level
+    default: true
